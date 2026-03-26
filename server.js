@@ -126,12 +126,3 @@ app.listen(PORT, () => {
 //curl -X POST http://localhost:5000/todos   -H "Content-Type: application/json"   -d '{"title":"Buy groceries11"}'
 
 
-create
-update
-delete
-
-CURL{
-  create
-update
-delete
-}
